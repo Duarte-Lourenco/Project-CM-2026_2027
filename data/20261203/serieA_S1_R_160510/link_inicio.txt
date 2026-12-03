@@ -1,0 +1,12 @@
+Connected to 68:aa:c4:48:e6:31 (on wlo1)
+	SSID: MEO-48E630
+	freq: 5180
+	RX: 51350 bytes (317 packets)
+	TX: 27445 bytes (254 packets)
+	signal: -53 dBm
+	rx bitrate: 14.4 MBit/s VHT-MCS 0 short GI VHT-NSS 2
+	tx bitrate: 234.0 MBit/s VHT-MCS 3 80MHz VHT-NSS 2
+
+	bss flags:	short-slot-time
+	dtim period:	1
+	beacon int:	100
