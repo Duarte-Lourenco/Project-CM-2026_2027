@@ -4,7 +4,7 @@
 # Exemplo: ./calib.sh wlp3s0 192.168.1.254
 
 IF=${1:?Indica a interface Wi-Fi, ex.: ./calib.sh wlp3s0}
-ROUTER=${2:-192.168.1.254}
+ROUTER=${2:-192.168.1.64}
 SAMPLES=20          # amostras por ponto (1 por segundo)
 OUT="calib_$(date +%Y%m%d_%H%M%S).csv"
 
